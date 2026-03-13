@@ -1,0 +1,68 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    display: flex;
+    width: 87px;
+    height: 20px;
+    margin: 47px 0 0 42px;
+    font-family: Poppins 400;
+    font-size: 14px;
+    color: #17233d;
+    line-height: 100%;
+    letter-spacing: 0.88px;
+    text-align: horizontal center;
+    
+}
+
+.menu-link {
+    width: 87px;
+    height: 20px;
+    margin: 47px 0 0 42px;
+}
+
+.menu-link1 {
+    width: 79px;
+    height: 21px;
+    margin: 47px 0 0 161px;
+}
+
+.menu-link2 {
+    width: 37px;
+    height: 21px;
+    margin: 47px 0 0 272px;
+}
+
+.menu-link3 {
+    width: 124px;
+    height: 51px;
+    margin: 32px 0 0 420px;
+}
+
+
+.menu-button {
+    width: 124px;
+    height: 51px;
+    margin: 32px 0 0 420px;
+    
+}
+
+
+img {
+    width: 595.18px;
+    height: 500px;
+    margin: 246px 0 0 121px;
+
+}
+
+
+h1{
+    font-family: Poppins 700;
+    font-size: 62px;
+    color: #161449;
+    line-height: 82px;
+    letter-spacing: 0.6px;
+}
